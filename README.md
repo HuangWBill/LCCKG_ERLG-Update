@@ -12,7 +12,7 @@
 
 <div>
     <h4 align="center">
-        This repository is an official implementation of LCCKG & ERLG-Update
+        This repository is an official implementation of  <a href="https://doi.org/10.1080/15481603.2026.2773290" target='_blank'>[Paper]</a> <a href="https://github.com/HuangWBill/LCCKG_ERLG-Update/blob/master/paper.pdf" target='_blank'>[PDF]</a>
     </h4>
 </div>
 
@@ -22,10 +22,30 @@
 
 ___________
 
-> The paper is currently under review. The source code, knowledge graph, pretrained resources, and documentation will be released immediately after paper acceptance.
+> ⭐ **The complete training and inference code will be made publicly available between June and August 2027. This repository will be updated accordingly.**
 
----
+___________
 
+## Table of Contents
+* [News](#news)
+* [Overview](#overview)
+* [Framework](#framework)
+* [LCCKG](#lcckg)
+* [ERLG-Update](#erlg-update)
+* [Supported LLMs](#supported-llms)
+* [Benchmark Results](#benchmark-results)
+* [Downstream Applications](#downstream-applications)
+* [Citation](#citation)
+* [Acknowledgement](#acknowledgements)
+* [Contact](#contact)
+
+___________
+## News
+
+- [2026-11-30] The **paper** has been accepted by ***GIScience & Remote Sensing***.
+- [2025-4-25] The work was completed.
+
+___________
 # Overview
 
 This repository presents **LCCKG**, the comprehensive **Land Cover Concept Knowledge Graph** for Earth observation, together with **ERLG-Update**, an efficient framework for incremental knowledge graph updating using Large Language Models (LLMs) and graph reasoning.
@@ -114,6 +134,40 @@ Compared with existing knowledge graph completion methods, ERLG-Update achieves:
 
 It completes the update of **75 unseen concepts** in only **824 seconds**, while requiring just **226 LLM calls**, substantially outperforming previous approaches.
 
+<table>
+<tr>
+<th colspan=2>Method</th><th>OA (%)</th><th>mF1 (%)</th>
+</tr>
+<tr>
+<td align="center" rowspan=3>Embedding-based methods</td><td align="center">DistMult</td><td align="center">92.90</td><td align="center">55.02</td>
+</tr>
+<tr>
+<td align="center">ComplEx</td><td align="center">94.48</td><td align="center">66.55</td>
+</tr>
+<tr>
+<td align="center">ConvE</td><td align="center">93.52</td><td align="center">55.34</td>
+</tr>
+<tr>
+<td align="center" rowspan=2>Text-based methods</td><td align="center">KG-BERT-a</td><td align="center">95.74</td><td align="center">75.38</td>
+</tr>
+<tr>
+<td align="center">KG-BERT-b</td><td align="center">95.81</td><td align="center">78.45</td>
+</tr>
+<tr>
+<td align="center" rowspan=3>Text-based methods</td><td align="center">KG-LLM</td><td align="center">91.00</td><td align="center">49.70</td>
+</tr>
+<tr>
+<td align="center">CP-KGC</td><td align="center">96.02</td><td align="center">77.95</td>
+</tr>
+<tr>
+<td align="center">ERLG-Update(DeepSeek-V3)</td><td align="center">96.03</td><td align="center">81.25</td>
+</tr>
+</table>
+
+<p align="center">
+<img src="figures/04.jpg" width="95%">
+</p>
+
 ---
 
 # Downstream Applications
@@ -130,7 +184,25 @@ Replacing manually designed class prompts with LCCKG-generated semantic expansio
 
 ---
 
-# Acknowledgements
+# Citation
+
+```bibtex
+@article{Huang31122026,
+author = {Huang, Wubiao and Li, Huchen and Liu, Haibing and Chen, Zizhen and Deng, Fei},
+title = {A graph reasoning-based framework for incremental updating of an open-world land cover concept knowledge graph},
+journal = {GIScience \& Remote Sensing},
+volume = {63},
+number = {1},
+pages = {2773290},
+year = {2026},
+publisher = {Taylor \& Francis},
+doi = {10.1080/15481603.2026.2773290},
+URL = {https://doi.org/10.1080/15481603.2026.2773290},
+}
+```
+
+---
+## Acknowledgements
 
 This project benefits from several excellent open-source projects and models, including:
 
@@ -142,15 +214,6 @@ This project benefits from several excellent open-source projects and models, in
 We sincerely thank the authors and developers for their outstanding contributions to the open-source community.
 
 ---
-# Contact
-If you have any questions regarding this work, please feel free to open an issue in this repository.
+## Contact
 
-For academic inquiries, please contact:
-
-Wubiao Huang
-
-E-mail: huangwubiao@whu.edu.cn
-
----
-
-⭐ **This repository will be continuously updated throughout the review process and after publication.**
+If you have any questions or suggestions, feel free to contact [Wubiao Huang](huangwubiao@whu.edu.cn).
