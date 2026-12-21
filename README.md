@@ -22,7 +22,11 @@
 
 ___________
 
+<<<<<<< HEAD
 > ⭐ **The complete training and inference code will be made publicly available between June and August 2027. This repository will be updated accordingly.**
+=======
+> The paper is currently under review. The source code, pretrained resources, and documentation will be released immediately after paper acceptance.
+>>>>>>> 7a7127729ce62c26a2545636e05c9063b1a9d438
 
 ___________
 
@@ -71,6 +75,8 @@ The proposed ERLG-Update consists of three major stages:
 ---
 
 # Land Cover Concept Knowledge Graph (LCCKG)
+
+Download Link：LCCKG
 
 The proposed knowledge graph contains
 
@@ -216,4 +222,16 @@ We sincerely thank the authors and developers for their outstanding contribution
 ---
 ## Contact
 
+<<<<<<< HEAD
 If you have any questions or suggestions, feel free to contact [Wubiao Huang](huangwubiao@whu.edu.cn).
+=======
+For academic inquiries, please contact:
+
+Wubiao Huang
+
+E-mail: huangwubiao@whu.edu.cn
+
+---
+
+⭐ **This repository will be continuously updated throughout the review process and after publication.**
+>>>>>>> 7a7127729ce62c26a2545636e05c9063b1a9d438
